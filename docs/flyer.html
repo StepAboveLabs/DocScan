@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DocScan Printable Guerrilla QR Flyer | Step Above Labs</title>
+  <link rel="icon" type="image/png" href="./assets/app_icon.png" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #E2E8F0;
+      color: #0F172A;
+      padding: 24px;
+    }
+    .toolbar {
+      max-width: 8.5in;
+      margin: 0 auto 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      background: #0F172A;
+      color: #FFFFFF;
+      padding: 12px 18px;
+      border-radius: 12px;
+    }
+    .toolbar a { color: #38BDF8; text-decoration: none; font-weight: 600; font-size: 0.92rem; }
+    .toolbar button {
+      background: #1565C0;
+      color: #FFFFFF;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 0.95rem;
+    }
+    .page {
+      width: 8.5in;
+      min-height: 10.6in;
+      margin: 0 auto;
+      background: #FFFFFF;
+      padding: 0.65in;
+      border: 4px solid #0F172A;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .top-tag {
+      display: inline-block;
+      background: #0F172A;
+      color: #FFFFFF;
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 8px 16px;
+      font-size: 0.9rem;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: 3.1rem;
+      line-height: 1.04;
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      margin-bottom: 18px;
+    }
+    .subhead {
+      font-size: 1.35rem;
+      font-weight: 600;
+      color: #334155;
+      margin-bottom: 26px;
+      border-left: 6px solid #1565C0;
+      padding-left: 16px;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .feat {
+      border: 2px solid #0F172A;
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+    .feat strong { display: block; font-size: 1.08rem; margin-bottom: 4px; }
+    .feat span { font-size: 0.94rem; color: #334155; }
+    .qr-section {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      border: 3px dashed #0F172A;
+      border-radius: 14px;
+      padding: 24px;
+      background: #F8FAFC;
+    }
+    .qr-section img {
+      width: 200px;
+      height: 200px;
+      flex-shrink: 0;
+      border: 4px solid #FFFFFF;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    }
+    .qr-copy h2 { font-size: 1.55rem; margin-bottom: 8px; }
+    .qr-copy p { font-size: 1.02rem; margin-bottom: 10px; color: #1E293B; }
+    .url {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.95rem;
+      font-weight: 700;
+      background: #E2E8F0;
+      padding: 6px 10px;
+      border-radius: 6px;
+      display: inline-block;
+    }
+    .footer {
+      margin-top: 22px;
+      padding-top: 14px;
+      border-top: 2px solid #0F172A;
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.92rem;
+      font-weight: 700;
+    }
+    @media print {
+      body { background: #FFFFFF; padding: 0; }
+      .toolbar { display: none; }
+      .page { border: 3px solid #000000; width: 100%; min-height: auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <div>
+      <strong>Guerrilla QR Flyer</strong> &middot; Print in black &amp; white or color for coffee shops, libraries, and campuses.
+      &nbsp;<a href="./">← Back to Site</a>
+    </div>
+    <button onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <div class="page">
+    <div>
+      <div class="top-tag">Android Beta Testers Wanted &middot; Google Play</div>
+      <h1>STOP PAYING $9.99/MO TO SCAN A PIECE OF PAPER.</h1>
+      <p class="subhead">
+        We built <strong>DocScan</strong>: an indie Android document scanner that works 100% offline—even in Airplane Mode. No watermarks. No cloud uploads.
+      </p>
+
+      <div class="features">
+        <div class="feat">
+          <strong>100% Offline &amp; Private</strong>
+          <span>Tax forms, receipts, and IDs stay on your phone. Zero custom servers.</span>
+        </div>
+        <div class="feat">
+          <strong>Zero Watermarks</strong>
+          <span>Clean, crisp PDFs even on the free tier. Built-in on-device OCR text copy.</span>
+        </div>
+        <div class="feat">
+          <strong>No Subscriptions Ever</strong>
+          <span>Free to use, with a simple one-time Pro option.</span>
+        </div>
+        <div class="feat">
+          <strong>Founding Tester Reward</strong>
+          <span>Test DocScan on Google Play for 14 days &amp; get a FREE Lifetime Pro code.</span>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="qr-section">
+        <img
+          src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&data=https%3A%2F%2Fstepabovelabs.github.io%2FDocScan%2F"
+          alt="QR code to https://stepabovelabs.github.io/DocScan/"
+        />
+        <div class="qr-copy">
+          <h2>Scan to Join the Google Play Beta</h2>
+          <p>Drop your Google Play email in 20 seconds and we'll send your official Play Store testing invite.</p>
+          <div class="url">stepabovelabs.github.io/DocScan</div>
+        </div>
+      </div>
+
+      <div class="footer">
+        <span>DocScan by Step Above Labs</span>
+        <span>stepabovelabs@gmail.com</span>
+        <span>X: @stepabovelabs</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

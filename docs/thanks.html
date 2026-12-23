@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>You're on the DocScan Beta List! | Step Above Labs</title>
+  <link rel="icon" type="image/png" href="./assets/app_icon.png" />
+  <style>
+    :root {
+      --primary: #1565C0;
+      --accent: #00BCD4;
+      --bg: #F8F9FC;
+      --surface: #FFFFFF;
+      --text: #0F172A;
+      --text-muted: #475569;
+      --border: #E2E8F0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --primary: #4F9CF9;
+        --accent: #26C6DA;
+        --bg: #0B1120;
+        --surface: #111827;
+        --text: #F1F5F9;
+        --text-muted: #94A3B8;
+        --border: #1F2937;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      max-width: 560px;
+      width: 100%;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 28px;
+      text-align: center;
+      box-shadow: 0 16px 40px rgba(15, 23, 42, 0.1);
+    }
+    .icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 16px;
+      margin-bottom: 18px;
+    }
+    h1 { font-size: 1.8rem; margin-bottom: 10px; letter-spacing: -0.02em; }
+    p { color: var(--text-muted); margin-bottom: 16px; line-height: 1.6; }
+    .steps {
+      text-align: left;
+      background: rgba(21, 101, 192, 0.08);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin: 20px 0 24px;
+      font-size: 0.92rem;
+    }
+    .steps li { margin: 8px 0 8px 18px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+    .btn {
+      display: inline-block;
+      padding: 12px 18px;
+      border-radius: 10px;
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 0.94rem;
+      cursor: pointer;
+      border: none;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #1565C0, #0288D1);
+      color: #FFFFFF;
+    }
+    .btn-secondary {
+      background: transparent;
+      border: 1.5px solid var(--border);
+      color: var(--text);
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img class="icon" src="./assets/app_icon.png" alt="DocScan" />
+    <h1>You're on the Beta List! 🎉</h1>
+    <p>Thanks for helping <strong>Step Above Labs</strong> test DocScan on Android.</p>
+
+    <div class="steps">
+      <strong>What happens next:</strong>
+      <ol>
+        <li>We add your Google Play email to our Closed Testing list (usually within a few hours).</li>
+        <li>Watch your inbox for an email from <strong>stepabovelabs@gmail.com</strong> with your official Google Play opt-in link.</li>
+        <li>Install DocScan and keep it for 14 days to receive your <strong>free Lifetime Pro unlock code</strong>!</li>
+      </ol>
+    </div>
+
+    <p style="font-size: 0.9rem;">Know another Android user who hates scanner subscriptions? Share the beta!</p>
+
+    <div class="actions">
+      <a
+        class="btn btn-primary"
+        target="_blank"
+        rel="noopener"
+        href="https://twitter.com/intent/tweet?text=Just%20joined%20the%20Android%20beta%20for%20DocScan%20by%20%40stepabovelabs%20%E2%80%94%20a%20100%25%20offline%20PDF%20scanner%20%26%20OCR%20with%20zero%20watermarks%20and%20no%20subscriptions!%20Join%20here%3A&url=https%3A%2F%2Fstepabovelabs.github.io%2FDocScan%2F"
+      >Share on X</a>
+      <button class="btn btn-secondary" onclick="navigator.clipboard.writeText('https://stepabovelabs.github.io/DocScan/'); this.textContent='Link Copied!';">Copy Beta Link</button>
+      <a class="btn btn-secondary" href="./">Back to Home</a>
+    </div>
+  </div>
+</body>
+</html>
